@@ -2,7 +2,7 @@
     "name": "gustawbzinkowski/bank",
     "description": "https://katalyst.codurance.com/bank",
     "require-dev": {
-        "phpunit/phpunit": "^9.0"
+        "phpunit/phpunit": "^12.5"
     },
     "authors": [
         {
